@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="176" viewBox="0 0 860 176" fill="none" role="img" aria-label="Core Focus Areas — Web3 QA, Playwright Automation, AI Agent Workflows">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Card 1: Web3 & Product QA -->
+  <rect x="0.5" y="0.5" width="275" height="175" rx="12" fill="#0D131F" stroke="#1E293B" stroke-width="1"/>
+  <rect x="20" y="20" width="28" height="20" rx="5" fill="#0F2922" stroke="#1E4D3E" stroke-width="1"/>
+  <text x="27" y="34" class="mono" font-size="10.5" font-weight="600" fill="#34D399">01</text>
+  <text x="58" y="34" class="mono" font-size="10.5" fill="#64748B" letter-spacing="0.5">PRODUCTION QA</text>
+
+  <text x="20" y="66" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">Web3 &amp; High-Pace QA</text>
+  <text x="20" y="90" class="sans" font-size="12" fill="#94A3B8">2 yrs at Triadmarkets (8-dev tech team).</text>
+  <text x="20" y="108" class="sans" font-size="12" fill="#94A3B8">15+ PRs/day, real-money crypto flows,</text>
+  <text x="20" y="126" class="sans" font-size="12" fill="#94A3B8">stress testing &amp; light FE/BE fixes.</text>
+  <text x="20" y="156" class="mono" font-size="10.5" fill="#34D399">15+ PRs/day · Risk QA · FE/BE</text>
+
+  <!-- Card 2: E2E & API Automation -->
+  <rect x="292.5" y="0.5" width="275" height="175" rx="12" fill="#0D131F" stroke="#1E293B" stroke-width="1"/>
+  <rect x="312" y="20" width="28" height="20" rx="5" fill="#0C2438" stroke="#1B486B" stroke-width="1"/>
+  <text x="319" y="34" class="mono" font-size="10.5" font-weight="600" fill="#38BDF8">02</text>
+  <text x="350" y="34" class="mono" font-size="10.5" fill="#64748B" letter-spacing="0.5">WEB2 &amp; OWNERSHIP</text>
+
+  <text x="312" y="66" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">Product, Support &amp; Pay</text>
+  <text x="312" y="90" class="sans" font-size="12" fill="#94A3B8">Web2 meetings &amp; payment gateways.</text>
+  <text x="312" y="108" class="sans" font-size="12" fill="#94A3B8">Tech/community support &amp; hands-on</text>
+  <text x="312" y="126" class="sans" font-size="12" fill="#94A3B8">input across product, design &amp; growth.</text>
+  <text x="312" y="156" class="mono" font-size="10.5" fill="#38BDF8">Gateways · Support · Ownership</text>
+
+  <!-- Card 3: AI Agent Workflows -->
+  <rect x="584.5" y="0.5" width="275" height="175" rx="12" fill="#0D131F" stroke="#1E293B" stroke-width="1"/>
+  <rect x="604" y="20" width="28" height="20" rx="5" fill="#1F1938" stroke="#3E326E" stroke-width="1"/>
+  <text x="611" y="34" class="mono" font-size="10.5" font-weight="600" fill="#A78BFA">03</text>
+  <text x="642" y="34" class="mono" font-size="10.5" fill="#64748B" letter-spacing="0.5">AI-AUGMENTED QA</text>
+
+  <text x="604" y="66" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">AI Agents &amp; Automation</text>
+  <text x="604" y="90" class="sans" font-size="12" fill="#94A3B8">AI agent orchestration, MCP tooling,</text>
+  <text x="604" y="108" class="sans" font-size="12" fill="#94A3B8">Playwright E2E &amp; mobile automation</text>
+  <text x="604" y="126" class="sans" font-size="12" fill="#94A3B8">on iOS &amp; Android (WDA &amp; ADB).</text>
+  <text x="604" y="156" class="mono" font-size="10.5" fill="#A78BFA">Agents · MCP · WDA · ADB</text>
+</svg>

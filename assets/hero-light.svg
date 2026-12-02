@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="236" viewBox="0 0 860 236" fill="none" role="img" aria-label="Gabriel Amorim — AI Agent Workflows &amp; Web3 QA Engineer">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="860" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <radialGradient id="glow-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 36) rotate(140) scale(340 210)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line-l" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <clipPath id="clip-hero-l">
+      <rect width="860" height="236" rx="14"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .dot-pulse { animation: pulse 2.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip-hero-l)">
+    <rect width="860" height="236" fill="url(#bg-light)"/>
+    <rect width="860" height="236" fill="url(#grid-light)"/>
+    <rect width="860" height="236" fill="url(#glow-light)"/>
+
+    <!-- Top status row -->
+    <rect x="34" y="28" width="236" height="24" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+    <circle cx="49" cy="40" r="4" fill="#059669" class="dot-pulse"/>
+    <text x="61" y="44" class="mono" font-size="10.5" font-weight="600" fill="#065F46" letter-spacing="0.6">REMOTE BR &amp; GLOBAL ASYNC</text>
+
+    <text x="286" y="44" class="mono" font-size="11" fill="#64748B">@eusealshy · Natal, BR (UTC-3)</text>
+
+    <!-- Main Identity -->
+    <text x="34" y="102" class="sans" font-size="34" font-weight="700" fill="#0F172A" letter-spacing="-0.8">Gabriel Amorim</text>
+    <rect x="34" y="114" width="164" height="2.5" rx="1.25" fill="url(#accent-line-l)"/>
+
+    <text x="34" y="142" class="sans" font-size="16" font-weight="600" fill="#334155">Web3 &amp; Web2 QA Engineer · AI-Augmented QA &amp; Agents</text>
+
+    <text x="34" y="172" class="sans" font-size="13" fill="#475569">3 yrs in Web3 · 2 yrs at Triadmarkets (~20-person co, 8-dev tech team).</text>
+    <text x="34" y="191" class="sans" font-size="13" fill="#475569">15+ PRs/day, payment gateways, iOS/Android (WDA/ADB) &amp; MCP.</text>
+
+    <!-- Right side minimal workflow card -->
+    <rect x="560" y="34" width="266" height="168" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="560" y="34" width="266" height="30" rx="10" fill="#F8FAFC"/>
+    <rect x="560" y="54" width="266" height="10" fill="#F8FAFC"/>
+    <line x1="560" y1="64" x2="826" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+
+    <circle cx="578" cy="49" r="3.5" fill="#CBD5E1"/>
+    <circle cx="590" cy="49" r="3.5" fill="#CBD5E1"/>
+    <circle cx="602" cy="49" r="3.5" fill="#CBD5E1"/>
+    <text x="618" y="53" class="mono" font-size="10.5" fill="#64748B">release-pipeline.ts</text>
+
+    <!-- Pipeline steps -->
+    <text x="578" y="88" class="mono" font-size="11.5" font-weight="600" fill="#059669">01</text>
+    <text x="602" y="88" class="mono" font-size="11.5" fill="#0F172A">PR Gatekeeping</text>
+    <text x="760" y="88" class="mono" font-size="10.5" font-weight="600" fill="#059669">15+/day</text>
+
+    <line x1="578" y1="99" x2="808" y2="99" stroke="#E2E8F0" stroke-width="1"/>
+
+    <text x="578" y="118" class="mono" font-size="11.5" font-weight="600" fill="#0284C7">02</text>
+    <text x="602" y="118" class="mono" font-size="11.5" fill="#0F172A">Web3 · Web2 · Pay</text>
+    <text x="772" y="118" class="mono" font-size="10.5" font-weight="600" fill="#059669">PROD</text>
+
+    <line x1="578" y1="129" x2="808" y2="129" stroke="#E2E8F0" stroke-width="1"/>
+
+    <text x="578" y="148" class="mono" font-size="11.5" font-weight="600" fill="#7C3AED">03</text>
+    <text x="602" y="148" class="mono" font-size="11.5" fill="#0F172A">AI Agents &amp; MCP</text>
+    <text x="772" y="148" class="mono" font-size="10.5" font-weight="600" fill="#0284C7">LIVE</text>
+
+    <line x1="578" y1="159" x2="808" y2="159" stroke="#E2E8F0" stroke-width="1"/>
+
+    <text x="578" y="182" class="mono" font-size="10.5" fill="#64748B">mode:</text>
+    <text x="616" y="182" class="mono" font-size="10.5" font-weight="600" fill="#059669">high ownership · team-first</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="859" height="235" rx="13.5" stroke="#CBD5E1" stroke-width="1"/>
+</svg>
