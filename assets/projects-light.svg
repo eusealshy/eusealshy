@@ -26,7 +26,7 @@
   <!-- Project 2 -->
   <rect x="292.5" y="0.5" width="275" height="215" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
   <rect x="312" y="1" width="76" height="3" rx="1.5" fill="#0284C7"/>
-  <text x="312" y="34" class="mono" font-size="10.5" font-weight="600" fill="#0284C7">PROJECT 02 · IN PROGRESS</text>
+  <text x="312" y="34" class="mono" font-size="10.5" font-weight="600" fill="#0284C7">PROJECT 02 · CI READY</text>
   <text x="312" y="62" class="sans" font-size="15.5" font-weight="700" fill="#0F172A">payment-gateway-qa-lab</text>
   <text x="312" y="88" class="sans" font-size="12" fill="#475569">Web2 &amp; Web3 payment gateway QA</text>
   <text x="312" y="106" class="sans" font-size="12" fill="#475569">sandbox: balances, webhook faults,</text>
