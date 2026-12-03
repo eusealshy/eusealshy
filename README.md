@@ -24,14 +24,14 @@ I'm a hands-on QA Engineer and builder with **3 years in Web3**, including **2 y
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg" />
-    <img alt="Featured Projects — qa-playwright-suite, vitrine-negocio-local, qa-bug-assistant" src="./assets/projects-dark.svg" width="100%" />
+    <img alt="Featured Projects — qa-playwright-suite, payment-gateway-qa-lab, qa-bug-assistant" src="./assets/projects-dark.svg" width="100%" />
   </picture>
 </p>
 
 | Repository | What it does | Focus |
 | :--- | :--- | :--- |
 | **[qa-playwright-suite](https://github.com/eusealshy/qa-playwright-suite)** | 18 E2E + REST API tests in Page Object Model (`auth`, `inventory`, `checkout`, `api`) | Playwright · TypeScript · GitHub Actions CI |
-| **payment-gateway-qa-lab** *(next)* | Web2/Web3 checkout & payment gateway fault simulator (balances, webhooks, idempotency, QA report) | Financial QA · Webhook Faults · Automated Tests |
+| **[payment-gateway-qa-lab](https://github.com/eusealshy/payment-gateway-qa-lab)** | Web2/Web3 checkout & payment gateway fault simulator (balances, webhooks, idempotency, QA report) | Financial QA · Webhook Faults · 13/13 CI Tests |
 | **qa-bug-assistant** *(roadmap)* | AI helper turning plain specs into structured test cases & Jira/Testlio bug reports | AI-Augmented QA · Reproducible reports |
 
 ---
